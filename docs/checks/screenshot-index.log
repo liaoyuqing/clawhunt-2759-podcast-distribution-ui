@@ -1,0 +1,11 @@
+# 截图证据索引（由 scripts/capture-screenshots.mjs 生成）
+# 采集口径：Edge 无头浏览器 1440x900 视口，页面 /podcast/distribution，mock 数据时间 会员空间平台 · 工作台
+# file | 场景 | 关键文本（与截图同屏同值） | 像素尺寸 | 字节数
+01-matrix-overview.png | 分发矩阵全景（10 期 × 4 平台 + 状态图例 + 接口记录） | 当前显示 10 / 10 期 · 统计 10 期 / 2 期 / 4 期 · 行顺序 ep-102,ep-105,ep-110,ep-108,ep-101,ep-103,ep-104,ep-106,ep-107,ep-109 | 1440x1601 | 264599
+02-drawer-open.png | 点待下架单元格打开抽屉，回填状态/链接/备注 | 第 17 期｜商机流转表怎么用：一次真实的资源对接复盘 · 抽屉含「待下架」 · 备注片段 第 17 期｜商机流转表怎么用：一次真实的资源对接复盘节目状态：已发布发布时间：2026/12/02 08:30最近更新 | 1440x900 | 150838
+03-drawer-http-error.png | 抽屉里填 http 链接，前端即时校验报错 | 链接必须以 https 开头（当前为 http） | 1440x900 | 150402
+04-drawer-domain-error.png | 抽屉里填非白名单域名，报错并列出允许域名 | 域名 example.org 不在白名单内（允许：ximalaya.com 及其子域名） | 1440x900 | 151308
+05-filter-pending.png | 勾选「只看待下架」：2 行全部置顶标红 | 当前显示 2 / 10 期 · 行顺序 ep-102,ep-105 · 首行含 待下架标记 | 1440x900 | 128122
+06-filter-stale.png | 勾选「只看已提交超过 7 天」：4 行并标超期天数 | 当前显示 4 / 10 期 · 行顺序 ep-101,ep-103,ep-104,ep-106 · 已提交 23 天 / 已提交 17.8 天 / 已提交 33 天 / 已提交 39 天 | 1440x1066 | 161413
+07-export-download.png | 选平台生成导出包，完成后给出 CSV 下载链接 | podcast-export-ep-101-20261213-1000.csv · 3 行 · 824 字节 | 1440x900 | 158459
+08-feed-copied.png | 页头三条栏目 Feed，点复制后按钮显示「已复制」 | 栏目 Feed复制后可粘贴到播客客户端的「通过 URL 订阅」产业会客厅https://feed.spaceshow.fm/shows/industry-salon.xml已复制会员故事https://feed.spaceshow.fm/shows/member-stories.xml复制月度圆桌https://feed.spaceshow.fm/shows/monthly-roundtable. | 1440x900 | 150491

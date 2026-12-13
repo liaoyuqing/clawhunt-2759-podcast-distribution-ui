@@ -1,0 +1,45 @@
+{
+  "name": "clawhunt-2759-podcast-distribution-ui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "会员空间平台 · 创始人播客栏目：工作台外部分发矩阵页（分发状态、链接回填、导出包），全部数据为虚构 mock。",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:matrix": "vitest run src/__tests__/01-matrix.spec.tsx",
+    "test:states": "vitest run src/__tests__/02-status-cells.spec.tsx",
+    "test:links": "vitest run src/__tests__/03-live-link.spec.tsx",
+    "test:drawer": "vitest run src/__tests__/04-drawer-edit.spec.tsx",
+    "test:validation": "vitest run src/__tests__/05-link-validation.spec.ts",
+    "test:filters": "vitest run src/__tests__/06-filters.spec.tsx",
+    "test:export": "vitest run src/__tests__/07-export-package.spec.tsx",
+    "test:feeds": "vitest run src/__tests__/08-feed-links.spec.tsx",
+    "test:data": "vitest run src/__tests__/09-mock-data.spec.ts",
+    "screenshots": "node scripts/capture-screenshots.mjs",
+    "verify": "node scripts/verify-evidence.mjs",
+    "evidence": "node scripts/verify-evidence.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "tdesign-react": "1.19.0",
+    "tdesign-icons-react": "0.6.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "6.6.3",
+    "@testing-library/react": "16.1.0",
+    "@testing-library/user-event": "14.6.1",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "jsdom": "26.1.0",
+    "playwright-core": "1.61.1",
+    "typescript": "5.7.3",
+    "vite": "6.3.5",
+    "vitest": "3.2.4"
+  }
+}

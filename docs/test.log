@@ -1,0 +1,70 @@
+﻿
+ RUN  v3.2.4 E:/AI接单/Clawhunt/delivery/work/2759/repo
+
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > 命中白名单的裸域名与子域名都放行 3ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > 相似但不同的域名不放行 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > https 且域名合法的链接通过，并给出归一化地址 2ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > http 链接被拒，错误码为 scheme 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > 空链接被拒，错误码为 empty 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > 无法解析的字符串被拒，错误码为 unparsable 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > 域名不在白名单被拒，错误码为 host，并列出允许域名 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 外链校验：https 与域名白名单 > 带账号密码的链接被拒，错误码为 credentials 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 保存前整体校验 > 已上线且链接为空时报错 2ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 保存前整体校验 > 非上线状态允许不填链接 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 保存前整体校验 > 已上线且链接合法时返回归一化地址 1ms
+ ✓ src/__tests__/05-link-validation.spec.ts > 保存前整体校验 > 备注超过上限时单独报错 0ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 恰好 10 期节目，id 唯一且为 ep-数字 形式 5ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 每期都有 4 个平台的分发单元，共 40 个 3ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 6 种分发状态全部出现，且每种都有样例 1ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 已上线的单元都填了外链且能过 https + 白名单校验 11ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 待下架与被驳回的单元都写了可执行的备注 1ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 不含真实企业名与个人信息：嘉宾均标注虚构，文案无手机号、邮箱、公司全称 5ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 时间字段统一 +08:00，已发布节目不晚于数据时间，排期与草稿晚于数据时间 3ms
+ ✓ src/__tests__/09-mock-data.spec.ts > mock 数据：10 期虚构节目覆盖 6 种状态 > 栏目 Feed 与节目数量符合需求：3 条 Feed，10 期节目 1ms
+ ✓ src/__tests__/02-status-cells.spec.tsx > 分发状态的颜色与文字 > 六种分发状态在矩阵里全部出现 305ms
+ ✓ src/__tests__/03-live-link.spec.tsx > 已上线单元格的链接图标 > 已上线单元格渲染外链图标，地址与 mock 数据一致 277ms
+ ✓ src/__tests__/06-filters.spec.tsx > 顶部筛选与排序 > 默认展示全部 10 期，未筛选时行数统计一致 304ms
+ ✓ src/__tests__/08-feed-links.spec.tsx > 栏目 Feed 链接与一键复制 > 页头展示全部三条栏目 Feed，链接与 mock 数据一致 401ms
+ ✓ src/__tests__/02-status-cells.spec.tsx > 分发状态的颜色与文字 > 每个单元格的文字与配色类名都和状态一致 157ms
+ ✓ src/__tests__/03-live-link.spec.tsx > 已上线单元格的链接图标 > 非已上线状态不渲染链接图标 142ms
+ ✓ src/__tests__/01-matrix.spec.tsx > 分发矩阵渲染 > 渲染 10 期节目行与 4 个平台列头 341ms
+ ✓ src/__tests__/04-drawer-edit.spec.tsx > 单元格抽屉：查看与编辑 > 点击单元格打开抽屉，回填当前状态、链接与备注 427ms
+ ✓ src/__tests__/06-filters.spec.tsx > 顶部筛选与排序 > 待下架的行默认置顶并标红 157ms
+ ✓ src/__tests__/02-status-cells.spec.tsx > 分发状态的颜色与文字 > 待下架单元格用警示色并写「待下架」 124ms
+ ✓ src/__tests__/03-live-link.spec.tsx > 已上线单元格的链接图标 > 链接图标数量等于 mock 数据里的已上线单元数量 124ms
+ ✓ src/__tests__/01-matrix.spec.tsx > 分发矩阵渲染 > 每行展示节目标题、发布时间与节目状态 143ms
+ ✓ src/__tests__/03-live-link.spec.tsx > 已上线单元格的链接图标 > 点击链接图标不会误开抽屉 149ms
+ ✓ src/__tests__/06-filters.spec.tsx > 顶部筛选与排序 > 只看待下架：只剩 2 行且都带待下架标记 154ms
+ ✓ src/__tests__/01-matrix.spec.tsx > 分发矩阵渲染 > 矩阵共 40 个可点击分发单元，每行 4 个 127ms
+ ✓ src/__tests__/02-status-cells.spec.tsx > 分发状态的颜色与文字 > 被驳回、已下架、已提交也各有独立文案 151ms
+ ✓ src/__tests__/02-status-cells.spec.tsx > 分发状态的颜色与文字 > 图例列出全部六种状态，且矩阵单元格不依赖颜色传达信息 166ms
+ ✓ src/__tests__/02-status-cells.spec.tsx > 分发状态的颜色与文字 > mock 数据里每种状态都至少有一个分发单元 1ms
+ ✓ src/__tests__/06-filters.spec.tsx > 顶部筛选与排序 > 只看已提交超过 7 天：列出 4 期并标出超期天数 154ms
+ ✓ src/__tests__/01-matrix.spec.tsx > 分发矩阵渲染 > 默认排序：待下架行置顶，其余按发布时间倒序 151ms
+ ✓ src/__tests__/01-matrix.spec.tsx > 分发矩阵渲染 > 每个单元格有可读的无障碍名称，键盘回车也能打开抽屉 180ms
+ ✓ src/__tests__/08-feed-links.spec.tsx > 栏目 Feed 链接与一键复制 > 点击复制会把该栏目的 Feed 地址写入剪贴板 526ms
+ ✓ src/__tests__/06-filters.spec.tsx > 顶部筛选与排序 > 两个条件同时勾选时没有交集，显示空状态并提示重置 151ms
+ ✓ src/__tests__/07-export-package.spec.tsx > 生成导出包 > 点行内按钮打开导出对话框，默认勾选该期已上线的平台 678ms
+ ✓ src/__tests__/04-drawer-edit.spec.tsx > 单元格抽屉：查看与编辑 > 把未提交改成已上线并回填合法链接后，单元格变为上线并有链接图标 641ms
+ ✓ src/__tests__/08-feed-links.spec.tsx > 栏目 Feed 链接与一键复制 > 复制另一个栏目后，上一个按钮回到「复制」 427ms
+ ✓ src/__tests__/04-drawer-edit.spec.tsx > 单元格抽屉：查看与编辑 > 已上线但链接为空时保存被拦下，单元格保持原状态 340ms
+ ✓ src/__tests__/06-filters.spec.tsx > 顶部筛选与排序 > 重置筛选后回到全部 10 期，按钮回到无需重置的状态 412ms
+ ✓ src/__tests__/06-filters.spec.tsx > 顶部筛选与排序 > 7 天边界：刚好 7 天不算超期，超过 7 天才算 2ms
+ ✓ src/__tests__/08-feed-links.spec.tsx > 栏目 Feed 链接与一键复制 > 每条 Feed 都是 https、互不重复，且都提供复制按钮 144ms
+ ✓ src/__tests__/04-drawer-edit.spec.tsx > 单元格抽屉：查看与编辑 > http 链接立即报错，保存被拦下 274ms
+ ✓ src/__tests__/04-drawer-edit.spec.tsx > 单元格抽屉：查看与编辑 > 域名不在白名单时报错并列出允许的域名 283ms
+ ✓ src/__tests__/07-export-package.spec.tsx > 生成导出包 > 导出完成后给出下载链接与文件名、行数 1386ms
+ ✓ src/__tests__/04-drawer-edit.spec.tsx > 单元格抽屉：查看与编辑 > 备注输入被限制在 200 字，计数器同步到上限 259ms
+ ✓ src/__tests__/04-drawer-edit.spec.tsx > 单元格抽屉：查看与编辑 > 改成已提交后单元格变为已提交并写入提交时间 324ms
+ ✓ src/__tests__/07-export-package.spec.tsx > 生成导出包 > 下载到的 CSV 含表头与所选平台的三行数据 1444ms
+ ✓ src/__tests__/07-export-package.spec.tsx > 生成导出包 > 全部未提交的节目默认勾选全部 4 个平台，导出 4 行 1326ms
+ ✓ src/__tests__/07-export-package.spec.tsx > 生成导出包 > 取消全部平台后点导出会被拦下并提示至少选一个平台 307ms
+ ✓ src/__tests__/07-export-package.spec.tsx > 生成导出包 > 导出对话框内能看到导出接口的调用记录 1206ms
+
+ Test Files  9 passed (9)
+      Tests  59 passed (59)
+   Start at  10:35:44
+   Duration  49.53s (transform 10.73s, setup 13.00s, collect 226.33s, tests 14.34s, environment 20.35s, prepare 2.25s)
+
+
+EXIT=0

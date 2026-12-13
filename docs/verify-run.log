@@ -1,0 +1,13 @@
+﻿OK   测试：59 条通过，测试文件 9 个
+OK   类型检查日志：EXIT=0
+OK   生产构建日志：EXIT=0
+OK   截图数量：8
+OK   截图索引：8 行，逐行与图片文件、尺寸对齐
+OK   需求对照表：17 条，全部 5 字段且证据路径存在
+OK   卫生扫描：44 个文本文件，关键词与裸 IP、40 位提交号命中 0 条
+
+自检通过：RESULT=PASS
+报告：docs/checks/verify-report.log
+EXIT=0
+
+EXIT=0
